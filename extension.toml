@@ -1,0 +1,15 @@
+id = "valk"
+name = "Valk"
+description = "Valk language support (Tree-sitter syntax highlighting and valk lsp)"
+version = "0.1.0"
+schema_version = 1
+authors = ["Lorenz Vandevelde"]
+repository = "https://github.com/valk-lang/zed-valk"
+
+[grammars.valk]
+repository = "https://github.com/valk-lang/tree-sitter-valk"
+rev = "64039a3042e7f63f0ec06e4503336b212db756de"
+
+[language_servers.valk]
+name = "Valk Language Server"
+languages = ["Valk"]
