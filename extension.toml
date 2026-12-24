@@ -8,7 +8,7 @@ repository = "https://github.com/valk-lang/zed-valk"
 
 [grammars.valk]
 repository = "https://github.com/valk-lang/tree-sitter-valk"
-rev = "4937d8b4e37dd21abf51900b6e6bd0f49b7c81c0"
+rev = "c45df59abdadf06e6128e13e733c30304cc1e343"
 
 [language_servers.valk]
 name = "Valk Language Server"
